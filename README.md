@@ -4,3 +4,4 @@ Bu depo, bilgisayar mühendisliği eğitimim boyunca öğrendiğim konuları ve 
   ## Notlar 
  | Tarih | Konu | Not dosyası |
   |---|---|---|
+  | 15.12.2026 | Algoritma nedir? | [algoritma/algoritma-nedir.md](algoritma/algoritma-nedir.md) |
